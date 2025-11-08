@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+	<channel>
+		<title>Lagrange</title>
+		<description>a minimalist Jekyll theme</description>
+		<link></link>
+		<atom:link href="/rss-feed.xml" rel="self" type="application/rss+xml" />
+		
+			<item>
+				<title>Welcome to Lagrange!</title>
+				
+					<dc:creator>Paul Le</dc:creator>
+				
+				
+					<description>&lt;p&gt;Lagrange is a minimalist Jekyll theme. The purpose of this theme is to provide a simple, clean, content-focused blogging platform for your personal site or blog. Below you can find everything you need to get started.&lt;/p&gt;
+</description>
+				
+				<pubDate>Fri, 01 Jan 2016 00:00:00 +0100</pubDate>
+				<link>http://localhost:4000/welcome-to-lagrange</link>
+				<guid isPermaLink="true">http://localhost:4000/welcome-to-lagrange</guid>
+			</item>
+		
+			<item>
+				<title>Getting Started</title>
+				
+					<dc:creator>Paul Le</dc:creator>
+				
+				
+					<description>&lt;h1 id=&quot;lagrange&quot;&gt;Lagrange&lt;/h1&gt;
+</description>
+				
+				<pubDate>Sat, 10 Oct 2015 00:00:00 +0200</pubDate>
+				<link>http://localhost:4000/getting-started</link>
+				<guid isPermaLink="true">http://localhost:4000/getting-started</guid>
+			</item>
+		
+			<item>
+				<title>Text Formatting Examples</title>
+				
+					<dc:creator>Paul Le</dc:creator>
+				
+				
+					<description>&lt;h1 id=&quot;markdown-support&quot;&gt;Markdown Support&lt;/h1&gt;
+</description>
+				
+				<pubDate>Wed, 01 Jan 2014 00:00:00 +0100</pubDate>
+				<link>http://localhost:4000/text-formatting-examples</link>
+				<guid isPermaLink="true">http://localhost:4000/text-formatting-examples</guid>
+			</item>
+		
+	</channel>
+</rss>
